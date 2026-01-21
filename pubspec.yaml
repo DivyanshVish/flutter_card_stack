@@ -1,0 +1,30 @@
+name: flutter_card_stack
+description: A production-ready animated card stack carousel widget for Flutter with smooth parallax animations, depth effects, and cross-platform support for mobile, web, and desktop.
+version: 1.0.0
+homepage: https://github.com/DivyanshVish/flutter_card_stack
+repository: https://github.com/DivyanshVish/flutter_card_stack
+issue_tracker: https://github.com/DivyanshVish/flutter_card_stack/issues
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=2.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+# Package topics for pub.dev discoverability
+topics:
+  - ui
+  - widget
+  - carousel
+  - animation
+  - cards
